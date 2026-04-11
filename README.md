@@ -1,4 +1,4 @@
-# 🎯 Live Deepfake Detection — Fusion Scanner
+
 ## Summary
 A real-time deepfake detection system that **automatically hunts for faces on screen**, locks onto them with a sniper-scope overlay, and runs **dual visual + audio analysis pipelines** simultaneously.
 
